@@ -43,11 +43,11 @@ Computer Science student in Brazil building real-world websites for local busine
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [**Operation: Blackout**](https://github.com/brunopansani-dev/operation_blackout) | Jogo FPS tático no navegador, com campanha, modo 4x4 e bots, desenvolvido com auxílio de IA (trabalho acadêmico) | JavaScript · Three.js · esbuild |
+| [**Operation: Blackout**](https://github.com/brunopansani-dev/operation_blackout) | Jogo FPS tático no navegador, com campanha, modo 4x4 e bots, desenvolvido com auxílio de IA (trabalho acadêmico) · [▶️ Jogar](https://brunopansani-dev.github.io/operation_blackout/) | JavaScript · Three.js · esbuild |
 | [**Imobiliária Meridional**](https://github.com/brunopansani-dev/sitemeridional) | Site institucional e catálogo de imóveis de uma imobiliária de Uberaba-MG | HTML · CSS · JavaScript |
-| [**Studio Classic Academia**](https://github.com/brunopansani-dev/siteSC) | Site responsivo de academia com planos, modalidades e horários | HTML · CSS · JavaScript · Vercel |
+| [**Studio Classic Academia**](https://github.com/brunopansani-dev/siteSC) | Site responsivo de academia com planos, modalidades e horários · [🌐 Ver site](https://studioclassicteste.vercel.app) | HTML · CSS · JavaScript · Vercel |
 | [**Igreja CEIFA**](https://github.com/brunopansani-dev/site-ceifa) | Site com informações e programação da Igreja CEIFA de Uberaba | HTML · CSS · JavaScript · Node.js |
-| [**Portfólio**](https://github.com/brunopansani-dev/portfolio) | Meu portfólio pessoal, com projetos e currículo | HTML · CSS · JavaScript |
+| [**Portfólio**](https://github.com/brunopansani-dev/portfolio) | Meu portfólio pessoal, com projetos e currículo · [🌐 Ver site](https://portfolio-seven-gilt-50.vercel.app) | HTML · CSS · JavaScript |
 
 ---
 
