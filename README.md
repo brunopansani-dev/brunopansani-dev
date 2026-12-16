@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Bruno 👋</h1>
 <p align="center">
-  Estudante de Ciência da Computação · Desenvolvedor Web · Futuro Engenheiro de IA<br>
-  <i>Computer Science student · Web Developer · Aspiring AI Engineer</i>
+  Estudante de Ciência da Computação · Desenvolvedor de Software · Futuro Engenheiro de IA<br>
+  <i>Computer Science student · Software Developer · Aspiring AI Engineer</i>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ### 🇺🇸 About me
 
-Computer Science student in Brazil building real-world websites for local businesses and learning AI along the way. Currently looking for internships and opportunities to grow as a developer.
+Computer Science student and software developer from Brazil, building real-world projects and learning AI along the way. Currently looking for internships and opportunities to grow as a developer.
 
 ---
 
